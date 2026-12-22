@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_bg"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="@string/title_linear"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/GridCell"
+                android:text="One,One" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Two,One" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Three,One" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Four,One" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/GridCell"
+                android:text="One,Two" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Two,Two" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Three,Two" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Four,Two" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/GridCell"
+                android:text="One,Three" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Two,Three" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Three,Three" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Four,Three" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/GridCell"
+                android:text="One,Four" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Two,Four" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Three,Four" />
+
+            <TextView
+                style="@style/GridCell"
+                android:text="Four,Four" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

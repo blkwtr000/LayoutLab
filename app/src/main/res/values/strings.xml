@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">界面布局实验</string>
+    <string name="title_menu">Android 界面布局实验</string>
+    <string name="menu_tip">选择下面的练习，逐个查看四种布局的实现效果</string>
+
+    <string name="btn_linear">1 · 线性布局（4×4 网格）</string>
+    <string name="btn_table">2 · 表格布局（菜单表）</string>
+    <string name="btn_constraint1">3 · 约束布局一（计算器）</string>
+    <string name="btn_constraint2">4 · 约束布局二（太空订票）</string>
+
+    <!-- 线性布局 -->
+    <string name="title_linear">线性布局 LinearLayout</string>
+
+    <!-- 表格布局 -->
+    <string name="table_header">Hello TableLayout</string>
+    <string name="menu_open">Open…</string>
+    <string name="menu_save">Save…</string>
+    <string name="menu_save_as">Save As…</string>
+    <string name="menu_import">Import…</string>
+    <string name="menu_export">Export…</string>
+    <string name="menu_quit">Quit</string>
+    <string name="key_ctrl_o">Ctrl-O</string>
+    <string name="key_ctrl_s">Ctrl-S</string>
+    <string name="key_ctrl_shift_s">Ctrl-Shift-S</string>
+    <string name="key_ctrl_e">Ctrl-E</string>
+
+    <!-- 约束布局一：计算器 -->
+    <string name="calc_title">ConstraintLayoutTest</string>
+    <string name="calc_input">Input</string>
+    <string name="calc_result">0.0</string>
+
+    <!-- 约束布局二：太空订票 -->
+    <string name="tab_stations">Space Stations</string>
+    <string name="tab_flights">Flights</string>
+    <string name="tab_rovers">Rovers</string>
+    <string name="city_dca">DCA</string>
+    <string name="city_mars">MARS</string>
+    <string name="trip_one_way">One Way</string>
+    <string name="trip_round">Round Trip</string>
+    <string name="traveller_one">1 Traveller</string>
+    <string name="action_depart">DEPART</string>
+    <string name="depart_toast">已选择 %1$s 前往 MARS，出发时间待确认</string>
+    <string name="planet_desc">目的地星球示意图</string>
+</resources>

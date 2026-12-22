@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ic_launcher_background">#3DDC84</color>
+
+    <color name="page_bg">#FFF7F5EF</color>
+    <color name="cell_stroke">#FF666666</color>
+    <color name="teal_bar">#FF00897B</color>
+    <color name="khaki_bar">#FFC9C6A4</color>
+    <color name="space_deep">#FF1C3B36</color>
+    <color name="space_green">#FF1E5B33</color>
+    <color name="pill_brown">#FFB26A2B</color>
+    <color name="pill_orange">#FFC2703A</color>
+    <color name="table_header_bg">#FFE3E3E3</color>
+</resources>

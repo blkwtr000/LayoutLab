@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_bg"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1">
+
+        <TableRow android:background="@color/table_header_bg">
+
+            <TextView
+                android:layout_span="2"
+                android:padding="10dp"
+                android:text="@string/table_header"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow>
+
+            <TextView
+                style="@style/MenuCell"
+                android:text="@string/menu_open" />
+
+            <TextView
+                style="@style/MenuCell"
+                android:text="@string/key_ctrl_o" />
+        </TableRow>
+
+        <TableRow>
+
+            <TextView
+                style="@style/MenuCell"
+                android:text="@string/menu_save" />
+
+            <TextView
+                style="@style/MenuCell"
+                android:text="@string/key_ctrl_s" />
+        </TableRow>
+
+        <TableRow>
+
+            <TextView
+                style="@style/MenuCell"
+                android:text="@string/menu_save_as" />
+
+            <TextView
+                style="@style/MenuCell"
+                android:text="@string/key_ctrl_shift_s" />
+        </TableRow>
+
+        <TableRow>
+
+            <TextView
+                style="@style/MenuCell"
+                android:drawableStart="@drawable/ic_menu_arrow"
+                android:drawablePadding="6dp"
+                android:text="@string/menu_import" />
+
+            <TextView style="@style/MenuCell" />
+        </TableRow>
+
+        <TableRow>
+
+            <TextView
+                style="@style/MenuCell"
+                android:drawableStart="@drawable/ic_menu_arrow"
+                android:drawablePadding="6dp"
+                android:text="@string/menu_export" />
+
+            <TextView
+                style="@style/MenuCell"
+                android:text="@string/key_ctrl_e" />
+        </TableRow>
+
+        <TableRow>
+
+            <TextView
+                style="@style/MenuCell"
+                android:text="@string/menu_quit" />
+
+            <TextView style="@style/MenuCell" />
+        </TableRow>
+    </TableLayout>
+
+</LinearLayout>

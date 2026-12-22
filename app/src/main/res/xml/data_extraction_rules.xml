@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 数据迁移规则示例文件，需要自定义时取消注释并修改 -->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- 用 include / exclude 控制需要备份的内容 -->
+    </cloud-backup>
+    <!--
+    <device-transfer>
+        <include domain="sharedpref" path="." />
+    </device-transfer>
+    -->
+</data-extraction-rules>

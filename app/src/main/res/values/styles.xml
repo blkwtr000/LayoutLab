@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 线性布局的单元格：等分高度、居中文字、细边框 -->
+    <style name="GridCell">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">2dp</item>
+        <item name="android:background">@drawable/bg_cell</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#FF222222</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- 表格布局的菜单单元格 -->
+    <style name="MenuCell">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:textColor">#FF222222</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+</resources>
