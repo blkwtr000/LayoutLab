@@ -26,10 +26,28 @@ android {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
+
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+            all {
+                // 若本机无法写入 ~/.m2，可预先下载 android-all jar 并用环境变量指定离线目录
+                if (System.getenv("ROBOLECTRIC_DEPS_DIR")) {
+                    systemProperty 'robolectric.offline', 'true'
+                    systemProperty 'robolectric.dependency.dir', System.getenv("ROBOLECTRIC_DEPS_DIR")
+                }
+            }
+        }
+    }
 }
 
 dependencies {
     implementation 'androidx.appcompat:appcompat:1.7.0'
     implementation 'com.google.android.material:material:1.12.0'
     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // 用 Robolectric 在 JVM 上真实渲染界面并截图，便于核对布局效果
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+    testImplementation 'androidx.test:core:1.6.1'
 }

@@ -11,7 +11,23 @@ Android 开发基础实验 2 的成果工程：用四种布局各实现一个界
 | 约束布局一（计算器） | `ConstraintLayout` | 标题与结果条上下约束铺满；16 个按键每行一条水平链（`chainStyle=spread`），行与行用 `layout_constraintTop_toBottomOf` 纵向串联；按键可实际运算（先乘除后加减） |
 | 约束布局二（太空订票） | `ConstraintLayout` | 顶部三个标签用 `LinearLayout` 等分；DCA / MARS 两个色块与中间换向图标水平对齐；One Way 胶囊与开关联动（切换显示 Round Trip）；星球图在标签与 DEPART 之间居中；DEPART 固定底部 |
 
-课件里约束布局二用到的图片来自“群文件”，仓库里没有，`drawable/planet.png` 是按课件效果自绘的替代素材；三个标签图标为自绘矢量图，需要时可换回课程提供的图片。
+约束布局二用到的星球、火箭、空间站、漫游车与换向图标均取自课程群文件素材（`galaxy.png`、`ic_rocket.png`、`ic_tab_station.png`、`ic_tab_flight.png`、`ic_tab_rover.png`、`ic_swap.png`）；`single_arrow.png` 在该屏未使用，存为 `ic_next_arrow.png` 备用。
+
+## 实现效果
+
+以下截图由 `app/src/test/java/com/blkwtr000/layoutlab/ScreenshotTest.java` 用 Robolectric 在 JVM 上真实渲染生成，不依赖模拟器；执行 `gradlew :app:testDebugUnitTest` 可重新生成到 `app/build/screenshots/`。
+
+| 菜单 | 线性布局（4×4 网格） |
+| --- | --- |
+| ![菜单](docs/screenshots/1-menu.png) | ![线性布局](docs/screenshots/2-linear-layout.png) |
+
+| 表格布局（菜单表） | 约束布局一（计算器） |
+| --- | --- |
+| ![表格布局](docs/screenshots/3-table-layout.png) | ![约束布局一](docs/screenshots/4-constraint-calculator.png) |
+
+| 约束布局二（太空订票） |
+| --- |
+| ![约束布局二](docs/screenshots/5-constraint-space.png) |
 
 ## 工程信息
 
