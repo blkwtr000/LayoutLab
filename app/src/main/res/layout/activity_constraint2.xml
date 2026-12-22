@@ -26,9 +26,10 @@
             android:orientation="vertical">
 
             <ImageView
-                android:layout_width="24dp"
-                android:layout_height="24dp"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
                 android:contentDescription="@string/tab_stations"
+                android:scaleType="fitCenter"
                 android:src="@drawable/ic_tab_station" />
 
             <TextView
@@ -48,9 +49,10 @@
             android:orientation="vertical">
 
             <ImageView
-                android:layout_width="24dp"
-                android:layout_height="24dp"
+                android:layout_width="16dp"
+                android:layout_height="28dp"
                 android:contentDescription="@string/tab_flights"
+                android:scaleType="fitCenter"
                 android:src="@drawable/ic_tab_flight" />
 
             <TextView
@@ -70,9 +72,10 @@
             android:orientation="vertical">
 
             <ImageView
-                android:layout_width="24dp"
-                android:layout_height="24dp"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
                 android:contentDescription="@string/tab_rovers"
+                android:scaleType="fitCenter"
                 android:src="@drawable/ic_tab_rover" />
 
             <TextView
@@ -101,11 +104,15 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tab_bar" />
 
+    <!-- 换向图标：白色方块底，与课件一致 -->
     <ImageView
         android:id="@+id/iv_swap"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@color/white"
         android:contentDescription="@string/city_mars"
+        android:padding="10dp"
+        android:scaleType="fitCenter"
         android:src="@drawable/ic_swap"
         app:layout_constraintBottom_toBottomOf="@id/city_dca"
         app:layout_constraintEnd_toStartOf="@id/city_mars"
@@ -168,7 +175,7 @@
         app:layout_constraintStart_toStartOf="@id/pill_trip"
         app:layout_constraintTop_toBottomOf="@id/pill_trip" />
 
-    <!-- 目的地星球示意图（课件图片来自群文件，此处用自绘素材替代） -->
+    <!-- 目的地星球与左侧小火箭，素材取自课程群文件 -->
     <ImageView
         android:id="@+id/iv_planet"
         android:layout_width="200dp"
@@ -177,11 +184,23 @@
         android:layout_marginBottom="16dp"
         android:contentDescription="@string/planet_desc"
         android:scaleType="fitCenter"
-        android:src="@drawable/planet"
+        android:src="@drawable/galaxy"
         app:layout_constraintBottom_toTopOf="@id/btn_depart"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/pill_traveller" />
+
+    <ImageView
+        android:id="@+id/iv_rocket"
+        android:layout_width="22dp"
+        android:layout_height="38dp"
+        android:layout_marginEnd="10dp"
+        android:contentDescription="@string/planet_desc"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_rocket"
+        app:layout_constraintBottom_toBottomOf="@id/iv_planet"
+        app:layout_constraintEnd_toStartOf="@id/iv_planet"
+        app:layout_constraintTop_toTopOf="@id/iv_planet" />
 
     <Button
         android:id="@+id/btn_depart"
